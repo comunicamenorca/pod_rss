@@ -5,13 +5,20 @@
     <link>https://www.radioestel.cat/podcasts/tecnologia/</link>
     <description>Secció de tecnologia de Ràdio Estel amb Albert Cuesta</description>
     <language>ca</language>
-    <lastBuildDate>Thu, 26 Nov 2026 12:01:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:01:08 +0000</lastBuildDate>
     <image>
       <url>https://comunicamenorca.github.io/pod_rss/imatge-radioestel.png</url>
       <title>Tecnologia - Ràdio Estel</title>
       <link>https://www.radioestel.cat/podcasts/tecnologia/</link>
     </image>
     <itunes:image href="https://comunicamenorca.github.io/pod_rss/imatge-radioestel.png" />
+    <item>
+      <title>Incidències en el DNI electrònic, l'ús de dades mòbils i canvis en l'ES-Alert</title>
+      <description>Albert Cuesta ens explica les incidències que va haver-hi per poder votar amb el DNI electrònic. Alhora, ens exposa com la IA està canviant l'ús de dades mòbils i els canvis de l'ES Alert que està impulsant la Generalitat.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.estelfitxers.com/podcasts/2026-2027/20261203_TECNOLOGIA___INCIDENCIES_VOT.mp3</guid>
+      <enclosure url="https://www.estelfitxers.com/podcasts/2026-2027/20261203_TECNOLOGIA___INCIDENCIES_VOT.mp3" type="audio/mpeg" length="0" />
+    </item>
     <item>
       <title>Jensen Huang, la febre per GTA 6 i la caiguda mundial de servidors</title>
       <description>Albert Cuesta ens explica qui és Jensen Huang . Fundador de Nvidia, l'empresa dels xips de la intel·ligència artificial, que ha acabat amb la seva pròpia carrera. També parlem de la febre pel videojoc GTA 6 , que tot just acaba de sortir. Per últim, analitza la caiguda mundial de diversos servidors : Microsoft (correu, Teams, el seu assistent d'IA), el banc Chase, Apple i la NSA.</description>
@@ -74,13 +81,6 @@
       <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://www.estelfitxers.com/podcasts/2025-2026/20260618_TECNOLOGIA___RECONEIXEMENT_FACIAL.mp3</guid>
       <enclosure url="https://www.estelfitxers.com/podcasts/2025-2026/20260618_TECNOLOGIA___RECONEIXEMENT_FACIAL.mp3" type="audio/mpeg" length="0" />
-    </item>
-    <item>
-      <title>El vessant tecnològic del viatge de Lleó XIV: cobertura i seguretat</title>
-      <description>Amb Albert Cuesta analitzem el vessant tecnològic del viatge de Lleó XIV, tant pel que fa a la cobertura de la xarxa com la seguretat. En altres notícies comentem l'abús de Google de la intel·ligència artificial i com Meta utilitza els seus empleats per entrenar-la.</description>
-      <pubDate>Thu, 04 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.estelfitxers.com/podcasts/2025-2026/20260604_TECNOLOGIA___PAPA.mp3</guid>
-      <enclosure url="https://www.estelfitxers.com/podcasts/2025-2026/20260604_TECNOLOGIA___PAPA.mp3" type="audio/mpeg" length="0" />
     </item>
   </channel>
 </rss>
