@@ -5,13 +5,20 @@
     <link>https://totib3.org/radio/informatiusmenorca</link>
     <description>Informatius de l'edició de Menorca d'IB3 Ràdio</description>
     <language>ca</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:01:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:30:51 +0000</lastBuildDate>
     <image>
       <url>https://comunicamenorca.github.io/pod_rss/imatge-ib3.png</url>
       <title>Informatius Menorca - IB3 Ràdio</title>
       <link>https://totib3.org/radio/informatiusmenorca</link>
     </image>
     <itunes:image href="https://comunicamenorca.github.io/pod_rss/imatge-ib3.png" />
+    <item>
+      <title>Informatiu Migdia - Edició Menorca · 14/12/2026</title>
+      <description>Informatiu Migdia - Edició Menorca · 14/12/2026</description>
+      <pubDate>Mon, 14 Dec 2026 14:30:00 +0000</pubDate>
+      <guid>https://media.ib3alacarta.com/fdb0bc41-dd49-420b-b2ec-88bf3e4b7328/1b3cd018-e1b8-49f3-a611-7f0f512d5773/8-605-162104.mp3</guid>
+      <enclosure url="https://media.ib3alacarta.com/fdb0bc41-dd49-420b-b2ec-88bf3e4b7328/1b3cd018-e1b8-49f3-a611-7f0f512d5773/8-605-162104.mp3" type="audio/mpeg" length="0" />
+    </item>
     <item>
       <title>Informatiu Matí - Edició Menorca · 14/12/2026</title>
       <description>Informatiu Matí - Edició Menorca · 14/12/2026</description>
@@ -144,13 +151,6 @@
       <pubDate>Mon, 30 Nov 2026 08:45:00 +0000</pubDate>
       <guid>https://media.ib3alacarta.com/fdb0bc41-dd49-420b-b2ec-88bf3e4b7328/837c7176-e5cc-4608-8d38-171763e125af/8-391-161659.mp3</guid>
       <enclosure url="https://media.ib3alacarta.com/fdb0bc41-dd49-420b-b2ec-88bf3e4b7328/837c7176-e5cc-4608-8d38-171763e125af/8-391-161659.mp3" type="audio/mpeg" length="0" />
-    </item>
-    <item>
-      <title>Informatiu Migdia - Edició Menorca · 27/11/2026</title>
-      <description>Informatiu Migdia - Edició Menorca · 27/11/2026</description>
-      <pubDate>Fri, 27 Nov 2026 14:30:00 +0000</pubDate>
-      <guid>https://media.ib3alacarta.com/fdb0bc41-dd49-420b-b2ec-88bf3e4b7328/dc19276a-ab1e-4092-b78c-bff82f4132b3/8-605-161608.mp3</guid>
-      <enclosure url="https://media.ib3alacarta.com/fdb0bc41-dd49-420b-b2ec-88bf3e4b7328/dc19276a-ab1e-4092-b78c-bff82f4132b3/8-605-161608.mp3" type="audio/mpeg" length="0" />
     </item>
   </channel>
 </rss>
