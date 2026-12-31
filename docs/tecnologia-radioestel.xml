@@ -5,13 +5,27 @@
     <link>https://www.radioestel.cat/podcasts/tecnologia/</link>
     <description>Secció de tecnologia de Ràdio Estel amb Albert Cuesta</description>
     <language>ca</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:01:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:01:03 +0000</lastBuildDate>
     <image>
       <url>https://comunicamenorca.github.io/pod_rss/imatge-radioestel.png</url>
       <title>Tecnologia - Ràdio Estel</title>
       <link>https://www.radioestel.cat/podcasts/tecnologia/</link>
     </image>
     <itunes:image href="https://comunicamenorca.github.io/pod_rss/imatge-radioestel.png" />
+    <item>
+      <title>La gigafàbrica d'IA a Móra la Nova, els ciberatacs i els textos llargs a 'X'</title>
+      <description>Amb Albert Cuesta expliquem en quin punt es troba la candidatura de Móra la Nova per acollir una gigafàbrica d'intel·ligència artificial. A més, comentem els diversos ciberatacs i els textos llargs a 'X'.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.estelfitxers.com/podcasts/2026-2027/20261231_TECNOLOGIA___IA.mp3</guid>
+      <enclosure url="https://www.estelfitxers.com/podcasts/2026-2027/20261231_TECNOLOGIA___IA.mp3" type="audio/mpeg" length="0" />
+    </item>
+    <item>
+      <title>La gigafàbrica d’IA a Móra la Nova i l’onada de ciberatacs</title>
+      <description>Albert Cuesta ens explica els detalls de la candidatura de Móra la Nova per acollir una de les grans gigafàbriques europees d’intel·ligència artificial i analitza què pot representar aquest projecte per al territori. També repassem l’onada de ciberatacs que afecta empreses i institucions, el paper de la intel·ligència artificial en l’automatització dels atacs i els riscos per a les nostres dades. Finalment, descobrim les novetats d’X, que ja permet publicar textos llargs de manera gratuïta per a tots els usuaris.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.estelfitxers.com/podcasts/2026-2027/20261231_TECNOLOGIA___IA.mp3</guid>
+      <enclosure url="https://www.estelfitxers.com/podcasts/2026-2027/20261231_TECNOLOGIA___IA.mp3" type="audio/mpeg" length="0" />
+    </item>
     <item>
       <title>La trajectòria de Ramon Ollé, el robatori de dades a Redsys i el mercat de segona mà dels iPhone</title>
       <description>Albert Cuesta ens acosta la trajectòria de Ramon Ollé, una figura clau en la història tecnològica del país i responsable de portar Epson a Catalunya. Alhora, analitzem el robatori de dades de targetes bancàries a Redsys. També descobrim el mercat de segona mà dels nous iPhone.</description>
@@ -67,20 +81,6 @@
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://www.estelfitxers.com/podcasts/2026-2027/20260907_TECNOLOGIA___NOVETATS_APPLE.mp3</guid>
       <enclosure url="https://www.estelfitxers.com/podcasts/2026-2027/20260907_TECNOLOGIA___NOVETATS_APPLE.mp3" type="audio/mpeg" length="0" />
-    </item>
-    <item>
-      <title>Polèmica amb Instagram, descens en vendes de mòbils i el Mundial de les operadores</title>
-      <description>En l'última secció de la temporada amb Albert Cuesta analitzem la polèmica d'Instagram per la utilització de fotografies de tercers. També comentem les estafes a assegurances de cotxe amb intel·ligència artificial, el descens de vendes de mòbils i els missatges dels operadors mòbils espanyols durant el Mundial.</description>
-      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.estelfitxers.com/podcasts/2025-2026/20260716_TECNOLOGIA___IMATGES_INSTAGRAM.mp3</guid>
-      <enclosure url="https://www.estelfitxers.com/podcasts/2025-2026/20260716_TECNOLOGIA___IMATGES_INSTAGRAM.mp3" type="audio/mpeg" length="0" />
-    </item>
-    <item>
-      <title>Gigafàbrica d'IA, el preu dels aparells electrònics i la privacitat de WhatsApp</title>
-      <description>Amb Albert cuestra tractem la construcció d'una gigafàbrica d'intel·ligència artificial, el preu dels aparells electrònics, la privacitat de WhatsApp i els mòbils fent de sismògrafs.</description>
-      <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.estelfitxers.com/podcasts/2025-2026/20260702_TECNOLOGIA___GIGAFABRICA.mp3</guid>
-      <enclosure url="https://www.estelfitxers.com/podcasts/2025-2026/20260702_TECNOLOGIA___GIGAFABRICA.mp3" type="audio/mpeg" length="0" />
     </item>
   </channel>
 </rss>
